@@ -10,4 +10,4 @@
 
 1x Mosfet (I used a mosfet on a breakout PCB from aliexpress)
 
-1x resistors for a voltage devider (you can use any value just make sure you plug them into the code, I recommend)
+1x resistors for a voltage devider (you can use any value just make sure you plug them into the code, I recommend a 100 K ohm and a 10 K ohm resistor)
