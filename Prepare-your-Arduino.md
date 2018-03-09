@@ -9,5 +9,6 @@ Step 4. Configure the Adafruit library for the 128x64 by
 Step 5. Upload the sketch to the Arduino 
 
 **Congratulations your Arduino is now prepared!**
+
 You are ready to move on to building the rest of the circuit 
  
