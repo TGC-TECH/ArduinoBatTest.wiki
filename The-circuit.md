@@ -10,6 +10,7 @@ Step 2: the Voltage divider
 ![Image (C) udemy ](https://blog.udemy.com/wp-content/uploads/2014/05/adruino-sketch.png)
 
 Step 3: Buttons
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vSyEKzZ26YtsYVQUVEPp1SeKQlBrDfvaagVO6Gur3Sz71_vbDCbu8gPxtcTubpAdw9DiUJdrJN1ZdYV/pub?w=1440&amp;h=1080">
 
 Step 4: Mosfet and load 
 
