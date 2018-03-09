@@ -5,6 +5,7 @@ Step 1: i2c display
 * GND to GND
 * SCL to Arduino pin A5 
 * SDA to Arduino pin A4 
+![Image from startingelectronics.org](https://startingelectronics.org/tutorials/arduino/modules/OLED-128x64-I2C-display/arduino-oled-connection.jpg)
 
 Step 2: the Voltage divider 
 ![Image (C) udemy ](https://blog.udemy.com/wp-content/uploads/2014/05/adruino-sketch.png)
