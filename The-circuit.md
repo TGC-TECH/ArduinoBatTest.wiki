@@ -7,7 +7,8 @@ Step 1: i2c display
 * SDA to Arduino pin A4 
 ![Image from startingelectronics.org](https://startingelectronics.org/tutorials/arduino/modules/OLED-128x64-I2C-display/arduino-oled-connection.jpg)
 
-Step 2: the Voltage divider 
+Step 2: the Voltage divider
+If you want you can use a voltage divider such as the one pictured below, which requies slight modifications to the code, however it causes too large a loss of accuracy to make it worthwhile and is there for not recommended, instead simply put  the positive lead of your voltage source to pin A0 and the negative to ground, your voltage source can not increase 5.0V which will limit you to single cell packs for most modern battery technology   
 ![Image (C) udemy ](https://blog.udemy.com/wp-content/uploads/2014/05/adruino-sketch.png)
 
 Step 3: Buttons
